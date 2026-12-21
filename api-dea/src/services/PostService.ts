@@ -53,6 +53,8 @@ export class PostService {
        WHERE p.id = ?`,
       [result.insertId]
     );
+    return rows[0] as PostRow;
+  }
 
   static async update(
     id: number,
