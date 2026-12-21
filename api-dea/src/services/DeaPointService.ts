@@ -53,6 +53,8 @@ export class DeaPointService {
       `SELECT * FROM ${table} WHERE id = ?`,
       [result.insertId]
     );
+    return rows[0] as DeaPointRow;
+  }
 
   static async update(
     id: number,
